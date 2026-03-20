@@ -1,0 +1,17 @@
+{
+  "generated": [
+    "ui/main_menu.png",
+    "ui/dojo_select.png",
+    "ui/game_bamboo.png",
+    "ui/game_sanctum.png",
+    "ui/game_void.png",
+    "ui/game_over.png",
+    "ui/leaderboard.png",
+    "ui/shop.png",
+    "ui/settings.png",
+    "ui/how_to_play.png",
+    "icon_512.png"
+  ],
+  "failed": [],
+  "total_tokens": 27971
+}

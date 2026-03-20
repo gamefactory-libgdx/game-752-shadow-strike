@@ -1,0 +1,70 @@
+{
+  "archetype": "laser-dodge",
+  "selection": {
+    "sprites/character": {
+      "pack": "craftpix-spaceship-2d-game-sprites",
+      "source": "craftpix",
+      "path": "characters/space/craftpix-spaceship-2d-game-sprites",
+      "type": "character",
+      "theme": [
+        "space",
+        "sci-fi"
+      ],
+      "png_count": 682
+    },
+    "sprites/tileset": {
+      "pack": "sketch-town-expansion",
+      "source": "kenney",
+      "path": "tilesets/side/city/sketch-town-expansion",
+      "type": "tileset",
+      "theme": [
+        "urban"
+      ],
+      "png_count": 236
+    },
+    "sprites/ui": {
+      "pack": "medals",
+      "source": "kenney",
+      "path": "ui/generic/medals",
+      "type": "ui",
+      "theme": [
+        "generic"
+      ],
+      "png_count": 27
+    },
+    "backgrounds/menu": {
+      "pack": "craftpix-space-shooter-creation-kit-pixel-art-backgrounds",
+      "source": "craftpix",
+      "path": "enemies/space/craftpix-space-shooter-creation-kit-pixel-art",
+      "type": "background",
+      "theme": [
+        "space",
+        "sci-fi"
+      ],
+      "png_count": 124
+    },
+    "backgrounds/game": {
+      "pack": "free-futuristic-city-pixel-art-backgrounds",
+      "source": "craftpix",
+      "path": "tilesets/side/city/free-futuristic-city-pixel-art-backgrounds",
+      "type": "background",
+      "theme": [
+        "city",
+        "sci-fi",
+        "urban"
+      ],
+      "png_count": 11
+    }
+  },
+  "buttons": {
+    "color": "Blue",
+    "files": [
+      "button_rectangle_depth_gradient.png",
+      "button_rectangle_depth_flat.png",
+      "button_round_depth_gradient.png",
+      "button_round_depth_flat.png",
+      "star.png",
+      "star_outline.png"
+    ]
+  }
+}
